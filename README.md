@@ -1,4 +1,8 @@
-## Hi there 👋
+## Introducing Nitrogen LLC.
+Nitrogen LLC. is an American technology and multimedia studio that works on improving the world with software that works for you, not against you, while also never tracking you!
+
+## Come Back Soon
+We understand this isn't a lot of information, that is because we never stop improving our software. God Bless, Stay Safe!
 
 <!--
 **NitrogenLLC/NitrogenLLC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
