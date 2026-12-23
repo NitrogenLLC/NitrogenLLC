@@ -1,20 +1,18 @@
 ## Introducing Nitrogen LLC.
 Nitrogen LLC. is an American technology and multimedia studio that works on improving the world with software that works for you, not against you, while also never tracking you!
 
-## Come Back Soon
-We understand this isn't a lot of information, that is because we never stop improving our software. God Bless, Stay Safe!
+## Safety & Security
+Nitrogen LLC. always focuses on the safety and security of products, even for products that don't earn the company any money. From AI, to algorithms, and more, safety is the first priority.
 
-<!--
-**NitrogenLLC/NitrogenLLC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Games
 
-Here are some ideas to get you started:
+## Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## AI
+
+## Licenses & Licensing
+
+## Backers
+Nitrogen LLC. is backed by Real_EpicGamer, Freedom News, and Republic of Freedom LLC. 
+
+These backers only support operations and DO NOT bend or warp the missions, politics, and direction of the brand and it's services.
